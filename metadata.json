@@ -1,0 +1,6 @@
+{
+  "name": "FOCA",
+  "description": "ADHD-friendly AI coach for focus, clarity, and action",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
